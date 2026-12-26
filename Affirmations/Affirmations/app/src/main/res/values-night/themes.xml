@@ -1,0 +1,9 @@
+<resources>
+    <style name="Base.Theme.Affirmations" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorSurface">#161312</item>
+        <item name="colorPrimary">#F2B8BD</item>
+        <item name="colorSecondaryContainer">#4A2E2B</item>
+        <item name="colorOnSecondaryContainer">#FCE7E3</item>
+        <item name="colorOnSurface">#EDE0DD</item>
+    </style>
+</resources>
