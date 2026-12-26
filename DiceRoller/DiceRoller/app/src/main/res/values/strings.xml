@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">DiceRoller</string>
+    <string name="roll_label">Roll</string>
+    <string name="dice_desc">Dice image</string>
+    <string name="dice_value_desc">Dice showing %1$d</string>
+    <string name="toggle_dark_mode">Dark Mode</string>
+    <string name="toggle_light_mode">Light Mode</string>
+</resources>

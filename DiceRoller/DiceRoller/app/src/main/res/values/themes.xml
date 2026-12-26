@@ -1,0 +1,9 @@
+<resources>
+    <style name="Base.Theme.DiceRoller" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorSurface">@color/dice_bg_light</item>
+        <item name="colorPrimary">@color/dice_primary_light</item>
+        <item name="colorOnSurface">@color/dice_text_light</item>
+    </style>
+
+    <style name="Theme.DiceRoller" parent="Base.Theme.DiceRoller" />
+</resources>
