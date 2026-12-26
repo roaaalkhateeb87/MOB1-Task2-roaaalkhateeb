@@ -1,0 +1,7 @@
+<resources>
+    <style name="Base.Theme.Lemonade" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorSurface">#141311</item>
+        <item name="colorPrimary">#F6C945</item>
+        <item name="colorOnSurface">#F2EFE6</item>
+    </style>
+</resources>
