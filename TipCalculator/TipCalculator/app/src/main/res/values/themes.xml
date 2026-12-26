@@ -1,0 +1,11 @@
+<resources>
+    <style name="Base.Theme.TipCalculator" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorPrimary">#8D4956</item>
+        <item name="colorSecondaryContainer">#F4DCE0</item>
+        <item name="colorOnSecondaryContainer">#3B141D</item>
+        <item name="colorOnSurface">#1D1A1B</item>
+    </style>
+
+    <style name="Theme.TipCalculator" parent="Base.Theme.TipCalculator" />
+</resources>
